@@ -7,6 +7,9 @@ export default defineConfig({
   server: {
     port: 5201,
   },
+  build: {
+    outDir: 'dist',
+  },
   plugins: [vue(), VitePWA({
     registerType: 'prompt',
     injectRegister: false,
